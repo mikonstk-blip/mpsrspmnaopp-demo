@@ -1,4 +1,30 @@
-# Shagay-Gulyay (demo)
+# Шагай-Гуляй — демо-сборка
 
-Demo Android build of the Shagay-Gulyay app.
-APK: see Releases.
+Демонстрационная сборка Android-приложения «Шагай-Гуляй» (**beta-1.29**, versionCode 8).
+
+## Скачать
+
+**[⬇ APK (beta-1.29)](https://github.com/mikonstk-blip/mpsrspmnaopp-demo/releases/download/v1.0-beta-1.29/shagay-gulyay-beta-1.29.apk)** · [Исходники (ZIP)](https://github.com/mikonstk-blip/mpsrspmnaopp-demo/releases/download/v1.0-beta-1.29/MPsRSPMnaOPP-sources.zip)
+
+SHA-256 APK: `83D30A8F71F8EB0840444DBE75382AB929E3F9853212C0F13CE4DC0CC57B1091`
+
+QR-код на скачивание: [`docs/qr.png`](docs/qr.png)
+
+![QR-код на скачивание APK](https://raw.githubusercontent.com/mikonstk-blip/mpsrspmnaopp-demo/main/docs/qr.png)
+
+## Установка
+
+1. Откройте ссылку на APK на телефоне (или отсканируйте QR-код).
+2. Скачайте файл `shagay-gulyay-beta-1.29.apk`.
+3. Разрешите установку из этого источника, если Android попросит.
+4. Откройте файл и установите.
+
+Сборка отладочная (`debug`), поэтому система может предупредить о неизвестном источнике.
+
+## Что внутри
+
+- Маршруты по достопримечательностям Москвы с объяснением выбранного пути.
+- Ближайший пересадочный узел метро у точки Б: все станции узла, выход и расстояние.
+- «Детали маршрута»: шторка со списком точек, низ всегда прижат к краю экрана.
+- Ссылка «Поделиться маршрутом» с точками и история маршрутов с точками.
+- Карточка точки с галереей, адресом, часами работы и фото.
